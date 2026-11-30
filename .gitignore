@@ -1,0 +1,17 @@
+# Gradle / Android build outputs
+.gradle/
+**/build/
+local.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+.DS_Store
+
+# Signing credentials - never commit
+*.jks
+*.keystore
+keystore.properties
+
+# Logs
+*.log

@@ -1,0 +1,152 @@
+[
+  {
+    "Version": 1,
+    "ListCategory": [
+      {
+        "IncomeExpenseCategoryID": "f7d3cca6-4b86-4d82-b544-3a2b194427b0",
+        "IncomeExpenseCategoryName": "Ăn sáng",
+        "IncomeExpenseCategoryType": 1,
+        "IncomeExpenseCategoryParentID": "ed4f628b-f928-423a-b259-c1a0877f5560",
+        "DictionaryKey": 67,
+        "IsSystem": true,
+        "ModifiedDate": null,
+        "IncomeExpenseCategoryNote": null,
+        "SortOrder": 67,
+        "UseCount": 0,
+        "ImageName": "CHI_an_sang.png"
+      },
+      {
+        "IncomeExpenseCategoryID": "dd90a47f-036f-4037-93cd-eae7c9cc755f",
+        "IncomeExpenseCategoryName": "Ăn trưa",
+        "IncomeExpenseCategoryType": 1,
+        "IncomeExpenseCategoryParentID": "ed4f628b-f928-423a-b259-c1a0877f5560",
+        "DictionaryKey": 68,
+        "IsSystem": true,
+        "ModifiedDate": null,
+        "IncomeExpenseCategoryNote": null,
+        "SortOrder": 68,
+        "UseCount": 0,
+        "ImageName": "CHI_an_trua.png"
+      },
+      {
+        "IncomeExpenseCategoryID": "b2b23bea-7710-48cc-8f14-192fa3985af6",
+        "IncomeExpenseCategoryName": "Ăn tối",
+        "IncomeExpenseCategoryType": 1,
+        "IncomeExpenseCategoryParentID": "ed4f628b-f928-423a-b259-c1a0877f5560",
+        "DictionaryKey": 69,
+        "IsSystem": true,
+        "ModifiedDate": null,
+        "IncomeExpenseCategoryNote": null,
+        "SortOrder": 69,
+        "UseCount": 0,
+        "ImageName": "CHI_an_toi.png"
+      },
+      {
+        "IncomeExpenseCategoryID": "30528e9f-dd4e-452b-816a-11f9bb818845",
+        "IncomeExpenseCategoryName": "Ngân hàng",
+        "IncomeExpenseCategoryType": 1,
+        "IncomeExpenseCategoryParentID": null,
+        "DictionaryKey": 70,
+        "IsSystem": true,
+        "ModifiedDate": null,
+        "IncomeExpenseCategoryNote": null,
+        "SortOrder": 70,
+        "UseCount": 0,
+        "ImageName": "CHI_ngan_hang.png"
+      },
+      {
+        "IncomeExpenseCategoryID": "2c10f50d-21ee-463f-bc58-801f277c1677",
+        "IncomeExpenseCategoryName": "Phí chuyển khoản",
+        "IncomeExpenseCategoryType": 1,
+        "IncomeExpenseCategoryParentID": "30528e9f-dd4e-452b-816a-11f9bb818845",
+        "DictionaryKey": 71,
+        "IsSystem": true,
+        "ModifiedDate": null,
+        "IncomeExpenseCategoryNote": null,
+        "SortOrder": 71,
+        "UseCount": 0,
+        "ImageName": "CHI_phi_chuyen_khoan.png"
+      }
+    ]
+  },
+  {
+    "Version": 2,
+    "ListCategory": [
+      {
+        "IncomeExpenseCategoryID": "5e249359-5599-4c76-be39-a9392ffd7b78",
+        "IncomeExpenseCategoryName": "Tiền ra",
+        "IncomeExpenseCategoryType": 1,
+        "IncomeExpenseCategoryParentID": null,
+        "DictionaryKey": 72,
+        "IsSystem": true,
+        "IncomeExpenseCategoryNote": null,
+        "SortOrder": 72,
+        "UseCount": 0,
+        "ImageName": "CHI_tien_ra.png"
+      },
+      {
+        "IncomeExpenseCategoryID": "48d2fe20-9a28-4bfa-96c1-b240fbebf4d2",
+        "IncomeExpenseCategoryName": "Tiền vào",
+        "IncomeExpenseCategoryType": 0,
+        "IncomeExpenseCategoryParentID": null,
+        "DictionaryKey": 73,
+        "IsSystem": true,
+        "IncomeExpenseCategoryNote": null,
+        "SortOrder": 73,
+        "UseCount": 0,
+        "ImageName": "THU_tien_vao.png"
+      }
+    ]
+  },
+  {
+    "Version": 3,
+    "ListCategory": [
+      {
+      "IncomeExpenseCategoryID": "d67e48f5-2f29-11f1-b7dd-005056b332bc",
+      "IncomeExpenseCategoryName": "Quỹ Nhóm",
+      "IncomeExpenseCategoryType": 0,
+      "IncomeExpenseCategoryParentID": null,
+      "DictionaryKey": 74,
+      "IsSystem": true,
+      "IncomeExpenseCategoryNote": null,
+      "SortOrder": 74,
+      "UseCount": 0,
+      "ImageName": "THU_quy_nhom.png"
+      }
+    ]
+  },
+  {
+    "Version": 4,
+      "ListCategory":[
+        {
+         "IncomeExpenseCategoryID": "c6a51eb1-42f0-11f1-b994-005056b332bc",
+         "IncomeExpenseCategoryName": "Mua tài sản",
+         "IncomeExpenseCategoryType": 1,
+         "IncomeExpenseCategoryParentID": null,
+         "DictionaryKey": 90,
+         "IsSystem": true,
+         "IncomeExpenseCategoryNote": null,
+         "SortOrder": 90,
+         "UseCount": 0,
+         "ImageName": "CHI_mua_tai_san.png"
+         }
+        ]
+  },
+  {
+    "Version": 5,
+      "ListCategory":[
+        {
+         "IncomeExpenseCategoryID": "2c10f50d-21ee-463f-bc58-801f277c1678",
+         "IncomeExpenseCategoryName": "Thanh toán trả góp",
+         "IncomeExpenseCategoryType": 1,
+         "IncomeExpenseCategoryParentID": "30528e9f-dd4e-452b-816a-11f9bb818845",
+         "DictionaryKey": 91,
+         "IsSystem": true,
+         "IncomeExpenseCategoryNote": null,
+         "SortOrder": 91,
+         "UseCount": 0,
+         "ImageName": "CHI_thanh_toan_tra_gop.png"
+         }
+        ]
+  }
+]
